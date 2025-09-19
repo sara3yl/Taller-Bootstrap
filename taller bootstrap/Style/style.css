@@ -1,0 +1,42 @@
+.div01 {
+    width: 70% auto;
+    margin: 0 auto;
+}
+
+header {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.div02 {
+    padding: 10px;
+}
+
+.div3 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.class {
+    background-color: rgb(253, 62, 87);
+}
+
+.class1 {
+    background-color: rgb(253, 81, 187);
+}
+
+.class2 {
+    background-color: rgb(255, 57, 245);
+}
+
+.footer1 {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    background-color: rgb(167, 145, 145);
+}
